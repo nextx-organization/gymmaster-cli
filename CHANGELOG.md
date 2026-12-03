@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+
+- Same features as 0.4.0; fixes a test that assumed one brand's environment variable name.
+
 ## 0.4.0
 
 - New `app` commands to build apps that plug into the product: `app init` writes a starter `nextx.app.json` and a small server that verifies the context ticket; `app link`, `app validate`, `app deploy` (immutable versions, `--dry-run`), `app versions` and `app show`. Manifest errors are listed with their JSON path. A webhook signing secret is shown once on the first deploy that declares webhooks.
