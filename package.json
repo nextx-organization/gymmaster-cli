@@ -1,6 +1,6 @@
 {
   "name": "@gymmasterai/cli",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Gym Master in your terminal: chat with Gym Master AI on your workspace data, call the API, manage keys and webhooks",
   "keywords": [
     "gymmaster",
